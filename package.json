@@ -1,0 +1,11 @@
+{
+  "name": "u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A program that writes one line to /output/entry.txt: the 12 a.m. text from the pillow you sleep on, deadpan, 140 chars.",
+  "license": "MIT",
+  "scripts": {
+    "entry": "MAKEFUN_OUTPUT_DIR=out node main.ts"
+  }
+}
